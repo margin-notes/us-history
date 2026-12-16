@@ -1,8 +1,8 @@
 # U.S. History video lectures and study guides
 
-A video lecture and a printable study guide for each chapter of the free OpenStax *U.S. History* textbook, from The Educated Ear.
+A video lecture and a printable study guide for each chapter of the free OpenStax *U.S. History* textbook, from Margin Notes.
 
-Site: https://theeducatedear-eng.github.io/us-history/
+Site: https://margin-notes.github.io/us-history/ (part of the Margin Notes home page, https://margin-notes.github.io/)
 
 ## License
 
