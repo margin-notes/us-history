@@ -40,7 +40,7 @@ h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:6px 0 10px;font-weig
 .player{position:absolute;inset:0;background:#000;border-radius:10px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.45)}
 .player .poster{width:100%;height:100%;object-fit:cover;display:block}
 .player iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0}
-.big{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:0;background:var(--brandred);color:#fff;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+.big{position:absolute;z-index:1;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:0;background:var(--brandred);color:#fff;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5)}
 .big svg,.ctl svg{width:44%;height:44%;fill:currentColor}
 .player.on .big{display:none}
 .undock{display:none}
