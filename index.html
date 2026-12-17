@@ -20,7 +20,8 @@ header::before { content:""; position:absolute; inset:0; pointer-events:none;
   background:repeating-linear-gradient(to bottom, transparent 0 31px, rgba(243,234,216,.06) 31px 32px); background-position:0 12px; }
 header::after { content:""; position:absolute; top:0; bottom:0; left:max(10px, calc(50% - 560px)); width:8px; pointer-events:none;
   border-left:2px solid rgba(201,83,59,.75); border-right:2px solid rgba(201,83,59,.75); }
-header .wrap { position:relative; z-index:1; }
+/* below about 1130px the margin lines sit at the window's edge, so the header text moves right to clear them */
+header .wrap { position:relative; z-index:1; padding-left:clamp(16px, calc(582px - 50vw), 42px); }
 header .kicker { color:var(--brandgold); }
 header h1 { font-size:clamp(32px,5.4vw,54px); line-height:1.05; margin:8px 0 14px; font-weight:800; letter-spacing:-.02em; }
 header h1 span { color:var(--brandgold); }
