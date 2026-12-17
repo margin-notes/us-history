@@ -54,12 +54,13 @@ h2 { font-size:22px; margin:0 0 18px; font-weight:800; }
 .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
 .more { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; margin-top:auto; }
 .actions + .more { margin-top:10px; }
-/* live chapters: a red play button on the thumbnail (on hover; always shown on touch screens) */
-.play { position:absolute; z-index:1; left:50%; top:50%; width:62px; height:62px; margin:-31px 0 0 -31px; border-radius:50%;
+/* live chapters: a red play button in the thumbnail's top-left corner, clear of the title on the right and of the red
+   circles (on hover; always shown on touch screens) */
+.play { position:absolute; z-index:1; left:10px; top:10px; width:44px; height:44px; border-radius:50%;
   background:var(--brandred); box-shadow:0 4px 16px rgba(0,0,0,.45); opacity:0; transform:scale(.85); transition:opacity .15s, transform .15s; }
-.play::after { content:""; position:absolute; left:25px; top:19px; border-style:solid; border-width:12px 0 12px 19px; border-color:transparent transparent transparent #fff; }
+.play::after { content:""; position:absolute; left:17px; top:13px; border-style:solid; border-width:9px 0 9px 14px; border-color:transparent transparent transparent #fff; }
 a.pic:hover .play, a.pic:focus-visible .play { opacity:1; transform:scale(1); }
-@media (hover:none) { .play { opacity:.92; transform:scale(.8); } }
+@media (hover:none) { .play { opacity:1; transform:none; } }
 .btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; font-weight:600; text-decoration:none; color:var(--ink);
         border:1px solid var(--rule); border-radius:999px; padding:7px 14px; }
 .btn small { font-weight:400; opacity:.75; }

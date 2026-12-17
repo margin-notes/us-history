@@ -27,7 +27,8 @@ a{color:inherit}
 header{position:relative;overflow:hidden;color:var(--heroink);padding:18px 0 34px;background:radial-gradient(ellipse 90% 80% at 55% 40%,#241d16 0%,#16120e 70%,#0f0c09 100%)}
 header::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 31px,rgba(243,234,216,.06) 31px 32px);background-position:0 12px}
 header::after{content:"";position:absolute;top:0;bottom:0;left:max(8px,calc(50% - 632px));width:8px;pointer-events:none;border-left:2px solid rgba(201,83,59,.75);border-right:2px solid rgba(201,83,59,.75)}
-header .wrap{position:relative;z-index:1}
+/* below about 1280px the margin lines sit at the window's edge, so the header text moves right to clear them */
+header .wrap{position:relative;z-index:1;padding-left:clamp(20px,calc(660px - 50vw),40px)}
 .topnav{display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 14px Inter,system-ui,sans-serif;margin-bottom:22px;flex-wrap:wrap}
 .topnav a{color:#d9cfbd;text-decoration:none}.topnav a:hover{color:#fff}
 .crumbs a+a::before{content:"\203A";margin:0 8px;color:#8a7c68}
